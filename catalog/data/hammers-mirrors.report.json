@@ -1,6 +1,6 @@
 {
   "pairing": "hammers-mirrors",
-  "ranAt": "2026-11-23T21:36:54.267Z",
+  "ranAt": "2026-11-30T22:48:13.906Z",
   "sources": [
     {
       "id": "hidatool",
@@ -10,7 +10,7 @@
       "found": 0,
       "kept": 0,
       "errors": [],
-      "startedAt": "2026-11-23T21:30:30.104Z",
+      "startedAt": "2026-11-30T22:41:43.267Z",
       "sitemaps": [
         {
           "url": "https://hidatool.com/sitemap/sitemap.xml",
@@ -34,7 +34,7 @@
         "sitemap had no URLs (text/html): https://www.japanwoodworker.com/sitemap-index.xml",
         "sitemap had no URLs (text/html): https://www.japanwoodworker.com/product-sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:30:30.103Z",
+      "startedAt": "2026-11-30T22:41:43.266Z",
       "sitemaps": [
         {
           "url": "https://www.japanwoodworker.com/sitemap.xml",
@@ -73,7 +73,7 @@
       "errors": [
         "robots: UND_ERR_HEADERS_OVERFLOW"
       ],
-      "startedAt": "2026-11-23T21:30:30.690Z",
+      "startedAt": "2026-11-30T22:41:44.470Z",
       "sitemaps": [
         {
           "url": "https://www.rockler.com/sitemap.xml",
@@ -110,7 +110,7 @@
       "found": 1124,
       "kept": 8,
       "errors": [],
-      "startedAt": "2026-11-23T21:30:30.057Z"
+      "startedAt": "2026-11-30T22:41:43.210Z"
     },
     {
       "id": "vaughan",
@@ -125,7 +125,7 @@
         "sitemap had no URLs (text/html): https://www.vaughanmfg.com/sitemap-index.xml",
         "sitemap had no URLs (text/html): https://www.vaughanmfg.com/product-sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:30:35.211Z",
+      "startedAt": "2026-11-30T22:41:48.334Z",
       "sitemaps": [
         {
           "url": "https://www.vaughanmfg.com/sitemap.xml",
@@ -162,7 +162,7 @@
       "found": 4249,
       "kept": 18,
       "errors": [],
-      "startedAt": "2026-11-23T21:30:34.014Z"
+      "startedAt": "2026-11-30T22:41:47.719Z"
     },
     {
       "id": "leevalley",
@@ -174,7 +174,7 @@
       "errors": [
         "sitemap 429: https://www.leevalley.com/sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:30:30.101Z",
+      "startedAt": "2026-11-30T22:41:43.264Z",
       "robotsStatus": 429,
       "sitemaps": [
         {
@@ -195,7 +195,7 @@
       "found": 112,
       "kept": 69,
       "errors": [],
-      "startedAt": "2026-11-23T21:30:59.199Z",
+      "startedAt": "2026-11-30T22:42:12.999Z",
       "sitemaps": [
         {
           "url": "https://www.centaurforge.com/sitemap.xml",
@@ -216,7 +216,7 @@
       "errors": [
         "sitemap 403: https://www.acehardware.com/sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:33:49.569Z",
+      "startedAt": "2026-11-30T22:45:05.258Z",
       "sitemaps": [
         {
           "url": "https://www.acehardware.com/sitemap.xml",
@@ -233,10 +233,10 @@
       "name": "Schoolhouse",
       "method": "shopify-feed",
       "fetched": 2,
-      "found": 285,
-      "kept": 12,
+      "found": 266,
+      "kept": 10,
       "errors": [],
-      "startedAt": "2026-11-23T21:33:49.956Z"
+      "startedAt": "2026-11-30T22:45:05.696Z"
     },
     {
       "id": "estwing",
@@ -246,7 +246,7 @@
       "found": 116,
       "kept": 71,
       "errors": [],
-      "startedAt": "2026-11-23T21:30:36.283Z",
+      "startedAt": "2026-11-30T22:41:49.691Z",
       "sitemaps": [
         {
           "url": "https://www.estwing.com/sitemap_index.xml",
@@ -280,10 +280,10 @@
       "name": "McGee & Co.",
       "method": "shopify-feed",
       "fetched": 12,
-      "found": 2887,
+      "found": 2793,
       "kept": 65,
       "errors": [],
-      "startedAt": "2026-11-23T21:33:51.962Z"
+      "startedAt": "2026-11-30T22:45:07.860Z"
     },
     {
       "id": "luluandgeorgia",
@@ -293,7 +293,7 @@
       "found": 999,
       "kept": 33,
       "errors": [],
-      "startedAt": "2026-11-23T21:34:04.289Z"
+      "startedAt": "2026-11-30T22:45:21.277Z"
     },
     {
       "id": "article",
@@ -305,7 +305,7 @@
       "errors": [
         "sitemap had no URLs (text/html): https://www.article.com/sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:34:09.668Z",
+      "startedAt": "2026-11-30T22:45:27.058Z",
       "sitemaps": [
         {
           "url": "https://www.article.com/sitemap.xml",
@@ -326,7 +326,7 @@
       "errors": [
         "sitemap 403: https://www.rejuvenation.com/sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:34:10.450Z",
+      "startedAt": "2026-11-30T22:45:27.863Z",
       "robotsStatus": 403,
       "sitemaps": [
         {
@@ -349,7 +349,7 @@
       "errors": [
         "sitemap 403: https://www.westelm.com/sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:34:10.885Z",
+      "startedAt": "2026-11-30T22:45:28.486Z",
       "robotsStatus": 403,
       "sitemaps": [
         {
@@ -372,7 +372,7 @@
       "errors": [
         "sitemap 403: https://www.cb2.com/sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:34:11.192Z",
+      "startedAt": "2026-11-30T22:45:28.968Z",
       "robotsStatus": 403,
       "sitemaps": [
         {
@@ -393,7 +393,7 @@
       "found": 357,
       "kept": 23,
       "errors": [],
-      "startedAt": "2026-11-23T21:34:11.450Z"
+      "startedAt": "2026-11-30T22:45:29.564Z"
     },
     {
       "id": "amber",
@@ -409,7 +409,7 @@
         "sitemap had no URLs (text/html): https://shoppeamberinteriors.com/sitemap-index.xml",
         "sitemap had no URLs (text/html): https://shoppeamberinteriors.com/product-sitemap.xml"
       ],
-      "startedAt": "2026-11-23T21:34:08.521Z",
+      "startedAt": "2026-11-30T22:45:24.817Z",
       "sitemaps": [
         {
           "url": "https://shoppeamberinteriors.com/sitemap.xml",
@@ -446,7 +446,7 @@
       "found": 0,
       "kept": 0,
       "errors": [],
-      "startedAt": "2026-11-23T21:34:15.545Z",
+      "startedAt": "2026-11-30T22:45:35.529Z",
       "note": "Via our /api/ebay/search once keys are approved."
     },
     {
@@ -457,7 +457,7 @@
       "found": 0,
       "kept": 0,
       "errors": [],
-      "startedAt": "2026-11-23T21:34:15.545Z",
+      "startedAt": "2026-11-30T22:45:35.529Z",
       "note": "Crawling Etsy isn't allowed; Etsy has an approval-gated API. Paste links via /import for now."
     },
     {
@@ -468,81 +468,8 @@
       "found": 0,
       "kept": 0,
       "errors": [],
-      "startedAt": "2026-11-23T21:34:15.545Z",
+      "startedAt": "2026-11-30T22:45:35.529Z",
       "note": "Vintage mirrors; paste links via /import."
-    },
-    {
-      "id": "ottofrei",
-      "name": "Otto Frei",
-      "method": "sitemap",
-      "fetched": 130,
-      "found": 120,
-      "kept": 102,
-      "errors": [],
-      "startedAt": "2026-11-23T21:31:10.676Z",
-      "sitemaps": [
-        {
-          "url": "https://www.ottofrei.com/sitemap.xml",
-          "status": 200,
-          "locs": 85,
-          "index": true
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_1.xml?from=7664265461974&to=7851722309846",
-          "status": 200,
-          "locs": 1001,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_2.xml?from=7851722670294&to=7852039012566",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_3.xml?from=7852039110870&to=7852445008086",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_4.xml?from=7852445892822&to=7853188546774",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_5.xml?from=7853189628118&to=7853635240150",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_6.xml?from=7853635338454&to=7889263919318",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_7.xml?from=7889263952086&to=7934809473238",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_8.xml?from=7934809506006&to=9152494272726",
-          "status": 200,
-          "locs": 1000,
-          "index": false
-        },
-        {
-          "url": "https://www.ottofrei.com/sitemap_products_9.xml?from=9153623130326&to=15496349221078",
-          "status": 200,
-          "locs": 298,
-          "index": false
-        }
-      ],
-      "candidates": 329
     },
     {
       "id": "blacksmithsdepot",
@@ -552,7 +479,7 @@
       "found": 106,
       "kept": 100,
       "errors": [],
-      "startedAt": "2026-11-23T21:30:39.310Z",
+      "startedAt": "2026-11-30T22:41:51.818Z",
       "sitemaps": [
         {
           "url": "https://blacksmithsdepot.com/sitemap.xml",
@@ -564,6 +491,79 @@
       "candidates": 106
     },
     {
+      "id": "ottofrei",
+      "name": "Otto Frei",
+      "method": "sitemap",
+      "fetched": 130,
+      "found": 120,
+      "kept": 102,
+      "errors": [],
+      "startedAt": "2026-11-30T22:42:23.694Z",
+      "sitemaps": [
+        {
+          "url": "https://www.ottofrei.com/sitemap.xml",
+          "status": 200,
+          "locs": 85,
+          "index": true
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_1.xml?from=7664265461974&to=7851722670294",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_2.xml?from=7851723489494&to=7852039110870",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_3.xml?from=7852039143638&to=7852445892822",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_4.xml?from=7852446122198&to=7853193101526",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_5.xml?from=7853194019030&to=7853636583638",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_6.xml?from=7853636681942&to=7889295802582",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_7.xml?from=7889295868118&to=7934811472086",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_8.xml?from=7934811504854&to=9155937730774",
+          "status": 200,
+          "locs": 1000,
+          "index": false
+        },
+        {
+          "url": "https://www.ottofrei.com/sitemap_products_9.xml?from=9156524310742&to=15496349221078",
+          "status": 200,
+          "locs": 293,
+          "index": false
+        }
+      ],
+      "candidates": 328
+    },
+    {
       "id": "uline",
       "name": "Uline",
       "method": "sitemap",
@@ -571,7 +571,7 @@
       "found": 101,
       "kept": 79,
       "errors": [],
-      "startedAt": "2026-11-23T21:34:13.308Z",
+      "startedAt": "2026-11-30T22:45:31.561Z",
       "sitemaps": [
         {
           "url": "http://www.uline.com/sitemapindex.xml",
